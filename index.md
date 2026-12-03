@@ -27,4 +27,4 @@
 
 ## 広告のようなもの
 
-<script async referrerpolicy="origin" src="https://ar-cdn.net/widget/v2.js" data-widget="wYO-K310DB5gC" data-test="true" data-diagnostic-token="g96X_RkQwQlN9U6i3-JpHSj_SBfX6ZSv"></script>
+<script async referrerpolicy="origin" src="https://ar-cdn.net/widget/v2.js" data-widget="wYO-K310DB5gC"></script>
