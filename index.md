@@ -24,3 +24,7 @@
 - [s0u7a](https://s0u7a.net/)
 
 <a href="https://www.yuito-it.jp/"><img src="https://www.yuito-it.jp/img/banner/yuitopia_200x40.gif" alt="yuitopia" width="200" height="40" /></a>
+
+## 広告のようなもの
+
+<script async referrerpolicy="origin" src="https://ar-cdn.net/widget/v2.js" data-widget="wYO-K310DB5gC"></script>
