@@ -1,14 +1,14 @@
 ## 自己紹介
 
-名前　　　: Kai Tomotake
-趣味　　　: Rust・Pythonによるプログラミング、読書
-好きな動物: ペンギン
+- 名前　　　: Kai Tomotake
+- 趣味　　　: Rust・Pythonによるプログラミング、読書
+- 好きな動物: ペンギン
 
 ### SNSアカウント
 
-Discord: [@kaitomotake](https://discord.com/users/1444905855039311903)
-X      : [@kaitomotake](https://x.com/kaitomotake)
-GitHub : [@KaiTomotake](https://github.com/KaiTomotake)
+- Discord: [@kaitomotake](https://discord.com/users/1444905855039311903)
+- X      : [@kaitomotake](https://x.com/kaitomotake)
+- GitHub : [@KaiTomotake](https://github.com/KaiTomotake)
 
 ### 主なプロジェクト
 
