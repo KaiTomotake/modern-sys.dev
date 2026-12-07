@@ -23,7 +23,13 @@
 - [ActiveTK](https://profile.activetk.jp)
 - [s0u7a](https://s0u7a.net/)
 
-<a href="https://www.yuito-it.jp/"><img src="https://www.yuito-it.jp/img/banner/yuitopia_200x40.gif" alt="yuitopia" width="200" height="40" /></a>
+<a href="https://www.yuito-it.jp/">
+    <img src="https://www.yuito-it.jp/img/banner/yuitopia_200x40.gif" alt="yuitopia" width="200" height="40" />
+</a>
+
+<a href="https://donneko.net/">
+    <img src="https://donneko.net/banner.png" alt="丼猫のウェブサイト" width="200" height="40" style="max-width: 100%; height: auto;">
+</a>
 
 ## 広告のようなもの
 
